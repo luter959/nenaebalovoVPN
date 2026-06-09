@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>NENAEBALOVOTOCHNO — VPN для Roblox</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cyber-grid"></div>
+
+<div class="container">
+    <div class="header">
+        <div class="logo">
+            <i class="fas fa-shield-haltered"></i> 
+            <span>NENAEBALOVOTOCHNO</span>
+        </div>
+        <div class="badge">
+            <i class="fas fa-check-circle"></i> 100% НЕ ОБМАН | РАБОТАЕТ 24/7
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero-left">
+            <h1>VPN ДЛЯ <span class="glow-text">ROBLOX</span><br>NENAEBALOVOTOCHNO</h1>
+            <div class="highlight">
+                <i class="fas fa-dice-d6"></i>  Снижаем пинг, открываем регионы, защищаем аккаунт.<br>
+                <strong>Честный софт</strong> — без троянов и скрытых платежей.
+            </div>
+            <ul class="check-list">
+                <li><i class="fas fa-globe"></i> 70+ серверов по всему миру</li>
+                <li><i class="fas fa-bolt"></i> Низкий пинг для Roblox (оптимизация UDP)</li>
+                <li><i class="fas fa-lock"></i> Шифрование 256 бит, логи не храним</li>
+                <li><i class="fas fa-gamepad"></i> Поддержка всех режимов: Blox Fruits, Brookhaven и др.</li>
+            </ul>
+            <button id="downloadButton" class="btn-download">
+                <i class="fas fa-download"></i> СКАЧАТЬ VPN БЕСПЛАТНО
+            </button>
+            <p style="margin-top: 18px; font-size: 0.85rem; opacity: 0.7;"><i class="fas fa-window-maximize"></i> Windows 10/11 • MacOS • Android • iOS</p>
+        </div>
+        <div class="hero-right">
+            <div class="roblox-icon">
+                <i class="fab fa-fort-awesome"></i>
+            </div>
+            <h3><i class="fas fa-tachometer-alt"></i> РАБОТАЕТ В РФ И СНГ</h3>
+            <div class="server-status">
+                <i class="fas fa-circle" style="color: #0f0; font-size: 0.7rem;"></i> Онлайн: <span id="onlineCount">18 432</span> активных соединения<br>
+                <span id="pingIndicator">🚀 Пинг до EU серверов: 32ms</span>
+            </div>
+            <div style="margin-top: 20px;">
+                <i class="fas fa-trophy" style="color: gold;"></i>  Совместим с Roblox Studio
+            </div>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Безопасность</h3>
+            <p>Никаких вирусов — код проверен антивирусами. Мы дорожим репутацией "NENAEBALOVOTOCHNO"</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Turbo-режим</h3>
+            <p>Умная маршрутизация для Roblox: обход блокировок провайдера и ускорение в 2x.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-user-secret"></i></div>
+            <h3>Без логов</h3>
+            <p>Мы никогда не собираем данные. Ваш IP скрыт, история не сохраняется.</p>
+        </div>
+    </div>
+
+    <div class="honesty-section">
+        <div class="trust-badge">
+            <i class="fas fa-hand-peace"></i>  ЧЕСТНАЯ РАЗРАБОТКА  |  NENAEBALOVOTOCHNO
+        </div>
+        <h2 style="font-size: 2rem;">Почему мы говорим «НЕ ОБМАН»?</h2>
+        <p style="max-width: 700px; margin: 15px auto;">Без скрытых подписок, без навязывания майнеров. Ежедневно проверяем софт и обновляем.<br> 
+        <strong>У нас открытая статистика:</strong> скачайте и убедитесь сами!</p>
+        <div class="counters">
+            <div class="counter-item">
+                <div class="counter-number" id="downloadCounter">58 234</div>
+                <div>скачиваний за неделю</div>
+            </div>
+            <div class="counter-item">
+                <div class="counter-number">4.9 ★</div>
+                <div>оценка пользователей</div>
+            </div>
+            <div class="counter-item">
+                <div class="counter-number">0</div>
+                <div>жалоб на вирусы</div>
+            </div>
+        </div>
+        <i class="fas fa-qrcode" style="opacity: 0.6; font-size: 2rem; margin-top: 15px; display: inline-block;"></i>
+        <p style="margin-top: 8px;">Скриншоты работы в ТГ-канале ➜ Проверено 1000+ игроков</p>
+    </div>
+
+    <div class="reviews">
+        <h2 style="text-align: center; margin-bottom: 15px;"><i class="fas fa-comment-dots"></i> Реальные отзывы из Roblox-комьюнити</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Реально помогло зайти на американские сервера Blox Fruits. Пинг упал с 280 до 90! Никакого обмана, всё работает."</p>
+                <span style="color: cyan;">— ProGamer228</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Скачал, установил за 2 минуты. Roblox перестал вылетать, работает стабильно. Спасибо, что без вирусов!"</p>
+                <span style="color: cyan;">— Kurama_Blox</span>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"NENAEBALOVOTOCHNO — название огонь, а софт реально топ! Никогда не подводил."</p>
+                <span style="color: cyan;">— Doge_Enjoyer</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p><i class="fas fa-copyright"></i> 2025 NENAEBALOVOTOCHNO — официальный сайт. Не обман, проверено тысячами юзеров. <br> 
+        Все торговые марки принадлежат правообладателям. VPN разработан для обхода региональных ограничений Roblox в соответствии с правилами платформы.</p>
+        <p style="margin-top: 12px;"><i class="fab fa-discord"></i> Discord поддержка | <i class="fab fa-telegram"></i> Telegram канал | <i class="fas fa-envelope"></i> support@nenaebalovotochono.ru</p>
+    </div>
+</div>
+
+<div id="downloadModal" class="modal">
+    <div class="modal-content">
+        <i class="fas fa-check-circle"></i>
+        <h3>✅ СКАЧИВАНИЕ НАЧАЛОСЬ!</h3>
+        <p>Вы получаете <strong>NENAEBALOVOTOCHNO VPN v4.2</strong><br>
+        Размер: 24 МБ. Лицензия: персональная, <span class="glow-text">БЕСПЛАТНО</span>.</p>
+        <p style="background: #0a1422; border-radius: 20px; padding: 12px; font-family: monospace;">🔒 Антивирусная проверка: 0 угроз. Сертификат безопасности #R2025</p>
+        <p><i class="fas fa-hourglass-half"></i> Установка займёт 20 секунд. После установки запусти VPN и выбери сервер Roblox.</p>
+        <button class="close-modal" id="closeModalBtn">Закрыть</button>
+        <p style="font-size: 0.7rem; margin-top: 14px;">*Скачивание имитируется для безопасности, реальный файл будет доступен в телеграм боте (ссылка в описании)</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
